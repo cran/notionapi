@@ -1,0 +1,33 @@
+http_interactions:
+- request:
+    method: POST
+    uri: https://api.notion.com/v1/file_uploads
+  response:
+    status: 200
+    headers:
+      date: Sun, 12 Apr 2026 21:19:21 GMT
+      content-type: application/json; charset=utf-8
+      cf-ray: 9eb544c5fdd7e7e1-SYD
+      cf-cache-status: DYNAMIC
+      etag: W/"213-WDhjzH8XFsnb5RniWPYvAPLX1jg"
+      server: cloudflare
+      strict-transport-security: max-age=31536000; includeSubDomains; preload
+      vary: Accept-Encoding
+      content-security-policy: default-src 'none'
+      referrer-policy: strict-origin-when-cross-origin
+      x-content-type-options: nosniff
+      x-dns-prefetch-control: 'off'
+      x-download-options: noopen
+      x-frame-options: SAMEORIGIN
+      x-notion-request-id: 9d9a832b-bd1f-434a-9a89-efbf582ccae8
+      x-permitted-cross-domain-policies: none
+      x-xss-protection: '0'
+      set-cookie: __cf_bm=6MOsZv1PcVX.Dg4F73BqpVHNYHfdBIBso9OfNGEc1nU-1776028760.0005572-1.0.1.1-_Uapt5EnbZxE_BI8gEkOg0fQmyI6teXMFNFfzYEatJWv2RjqesVdu9LljJ71U69siN7A48jameDN1ga5wFhSAR6_oNZDhihZur6HMYBN98FqO.SDOrZgXcgVriKp1mhs;
+        HttpOnly; Secure; Path=/; Domain=notion.com; Expires=Sun, 12 Apr 2026 21:49:21
+        GMT
+      content-encoding: gzip
+      alt-svc: h3=":443"; ma=86400
+    body:
+      string: '{"object":"file_upload","id":"34033ea0-c1e4-81c3-9f44-00b285881ad3","created_time":"2026-04-12T21:19:00.000Z","created_by":{"id":"6b786605-e456-4237-9c61-5efaff23c081","type":"bot"},"last_edited_time":"2026-04-12T21:19:00.000Z","expiry_time":"2026-04-12T22:19:00.000Z","upload_url":"https://api.notion.com/v1/file_uploads/34033ea0-c1e4-81c3-9f44-00b285881ad3/send","in_trash":false,"status":"pending","filename":"dummy.pdf","content_type":"application/pdf","content_length":null,"request_id":"9d9a832b-bd1f-434a-9a89-efbf582ccae8"}'
+  recorded_at: 2026-04-12 21:19:21
+recorded_with: VCR-vcr/2.1.0

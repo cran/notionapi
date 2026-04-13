@@ -8,6 +8,8 @@
 [![R-CMD-check](https://github.com/brenwin1/notionapi/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/brenwin1/notionapi/actions/workflows/R-CMD-check.yaml)
 [![Codecov test
 coverage](https://codecov.io/gh/brenwin1/notionapi/graph/badge.svg)](https://app.codecov.io/gh/brenwin1/notionapi)
+[![CRAN
+status](https://www.r-pkg.org/badges/version/notionapi)](https://CRAN.R-project.org/package=notionapi)
 <!-- badges: end -->
 
 notionapi is an R client library for [Notion
@@ -102,6 +104,7 @@ resp
 #>           "workspace": true
 #>         },
 #>         "workspace_name": "Brenwin's Notion",
+#>         "workspace_id": "8c95f187-450c-4f67-a013-54f17e298330",
 #>         "workspace_limits": {
 #>           "max_file_upload_size_in_bytes": 5368709120
 #>         }
@@ -112,7 +115,7 @@ resp
 #>   "has_more": false,
 #>   "type": "user",
 #>   "user": {},
-#>   "request_id": "7ecade3d-9ad8-4a02-bd8d-9aee421e18c6"
+#>   "request_id": "45cb6304-4905-440e-8998-27a49d255210"
 #> }
 ```
 
@@ -134,9 +137,11 @@ expected by the Notion API:
 
 Examples are provided throughout the [reference
 documentation](https://brenwin1.github.io/notionapi/reference/index.html).
-See [CommentsEndpoint
-create()](https://brenwin1.github.io/notionapi/reference/CommentsEndpoint.html#ref-examples)
-method for an example.
+
+Named `NULL` values are dropped and excluded from the request body. To
+send an explicit JSON `null`, use `NA` — [example usage to remove a
+page’s
+icon](https://brenwin1.github.io/notionapi/reference/PagesEndpoint.html#ref-examples).
 
 ### Pagination
 
@@ -149,5 +154,5 @@ Pagination parameters (`page_size` and `start_cursor`) are exposed as
 function arguments.
 
 For an example, see [BlocksChildrenEndpoint
-retrieve()](https://brenwin1.github.io/notionapi/reference/BlocksChildrenEndpoint.html#ref-examples)
+list()](https://brenwin1.github.io/notionapi/reference/BlocksChildrenEndpoint.html#ref-examples)
 method.

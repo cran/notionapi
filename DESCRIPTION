@@ -1,6 +1,6 @@
 Package: notionapi
 Title: Client for the 'Notion API'
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: 
     person("Brenwin", "Ang", , "brenwinalj@gmail.com", role = c("aut", "cre", "cph"))
 Description: Enable programmatic interaction with 'Notion' pages,
@@ -15,13 +15,13 @@ URL: https://brenwin1.github.io/notionapi/,
         https://github.com/brenwin1/notionapi
 BugReports: https://github.com/brenwin1/notionapi/issues
 Imports: cli, httr2, jsonlite, R6, rlang
-Suggests: promises, testthat (>= 3.0.0), vcr (>= 2.0.0)
+Suggests: curl, promises, testthat (>= 3.0.0), vcr (>= 2.0.0)
 Config/testthat/edition: 3
 Encoding: UTF-8
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2025-08-28 12:57:44 UTC; brenwin
+Packaged: 2026-04-12 21:41:59 UTC; brenwin
 Author: Brenwin Ang [aut, cre, cph]
 Maintainer: Brenwin Ang <brenwinalj@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-09-02 21:10:02 UTC
+Date/Publication: 2026-04-13 07:30:15 UTC

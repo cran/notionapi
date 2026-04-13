@@ -1,0 +1,33 @@
+http_interactions:
+- request:
+    method: DELETE
+    uri: https://api.notion.com/v1/views/34033ea0-c1e4-8192-ac14-000cdad096ce
+  response:
+    status: 200
+    headers:
+      date: Sun, 12 Apr 2026 21:19:04 GMT
+      content-type: application/json; charset=utf-8
+      cf-ray: 9eb544580b65e7e1-SYD
+      cf-cache-status: DYNAMIC
+      etag: W/"d5-PrLyag8Rn9M3KMk/G6WAX8LQDPY"
+      server: cloudflare
+      strict-transport-security: max-age=31536000; includeSubDomains; preload
+      vary: Accept-Encoding
+      content-security-policy: default-src 'none'
+      referrer-policy: strict-origin-when-cross-origin
+      x-content-type-options: nosniff
+      x-dns-prefetch-control: 'off'
+      x-download-options: noopen
+      x-frame-options: SAMEORIGIN
+      x-notion-request-id: b3ac0c2a-64a7-4102-b4a6-e5a066003751
+      x-permitted-cross-domain-policies: none
+      x-xss-protection: '0'
+      set-cookie: __cf_bm=BUHxTULPy1XBjNuE9kAq3hOTue1a9foJzh9NdyCOUrE-1776028742.4050694-1.0.1.1-XlkXWM_XmeT6_wQ.xlEp19LCjWEfzXrU5q_CCgzLjFdYeU8QEg7HooVoLKcu.yGiehlhJCvPybpEl3Sa0AN.TbZzPTXfcoyjuX0G_OKwHrIESG4rSukYplLnSFhAHZTe;
+        HttpOnly; Secure; Path=/; Domain=notion.com; Expires=Sun, 12 Apr 2026 21:49:04
+        GMT
+      content-encoding: gzip
+      alt-svc: h3=":443"; ma=86400
+    body:
+      string: '{"object":"view","id":"34033ea0-c1e4-8192-ac14-000cdad096ce","parent":{"type":"database_id","database_id":"ffec20ee-1450-4da8-9904-f4babba0e9c0"},"type":"table","request_id":"b3ac0c2a-64a7-4102-b4a6-e5a066003751"}'
+  recorded_at: 2026-04-12 21:19:04
+recorded_with: VCR-vcr/2.1.0

@@ -3,39 +3,35 @@ http_interactions:
     method: POST
     uri: https://api.notion.com/v1/comments
     body:
-      string: '{"parent":{"page_id":"23933ea0-c1e4-81d6-a6f6-dd5b57ad4aba"},"rich_text":[{"text":{"content":"Hello
-        world"}}]}'
+      string: '{"rich_text":[{"text":{"content":"Hello world!"}}],"parent":{"page_id":"34033ea0-c1e4-81c4-afa0-d1ec98de4bec"}}'
   response:
     status: 200
     headers:
-      alt-svc: h3=":443"; ma=86400
-      cf-cache-status: DYNAMIC
-      cf-ray: 96389e2fcbf8271a-MEL
-      content-encoding: gzip
-      content-security-policy: default-src 'none'
+      date: Sun, 12 Apr 2026 21:19:07 GMT
       content-type: application/json; charset=utf-8
-      date: Wed, 23 Jul 2025 05:01:06 GMT
-      etag: W/"2c9-tTO6j5MuGlSC7xfvauARCqwxGos"
-      referrer-policy: strict-origin-when-cross-origin
+      cf-ray: 9eb544728804e7e1-SYD
+      cf-cache-status: DYNAMIC
+      etag: W/"2cb-HpHEpRkXiybk1w6bJA4EDqNNAKU"
       server: cloudflare
-      set-cookie:
-      - __cf_bm=II3LOct8u5ggm047xEdirVBzgeMpGrcLvWdyOLC7h4o-1753246866-1.0.1.1-8G.0GipzJE7eOj0gO30x9Ep85Cl7o0Vc7jsrtqeC8cSztNk1rZKhBlvQdbI_An2tkJbSK1w9iNFVXNbvEaVm.v8Lfvki1QvF0ij2uwevJqc;
-        path=/; expires=Wed, 23-Jul-25 05:31:06 GMT; domain=.notion.com; HttpOnly;
-        Secure; SameSite=None
-      - _cfuvid=QlfpeMQFraAdz3Jh3LMaEPg_0U3CTmVF5DIexAGmvMg-1753246866231-0.0.1.1-604800000;
-        path=/; domain=.notion.com; HttpOnly; Secure; SameSite=None
       strict-transport-security: max-age=31536000; includeSubDomains; preload
       vary: Accept-Encoding
+      content-security-policy: default-src 'none'
+      referrer-policy: strict-origin-when-cross-origin
       x-content-type-options: nosniff
       x-dns-prefetch-control: 'off'
       x-download-options: noopen
       x-frame-options: SAMEORIGIN
-      x-notion-request-id: adbd7b2a-2d2a-4165-8269-4f00cea711ba
+      x-notion-request-id: 9d02c544-abcc-4224-bd68-6009ea129c89
       x-permitted-cross-domain-policies: none
       x-xss-protection: '0'
+      set-cookie: __cf_bm=G6eO852zxARqdOQfQ_xt4Fj0GCF04_7jH_nBbTMrvTw-1776028746.6410081-1.0.1.1-eDA7iFUfsmWV9QIjKxcvhqKk9pZrbIgQSn3uATaAK9r7soeKM77vam_qzuPnnObQ6QKISeLuAh.6RN0ivmDRG3IVbIEj5FJS96fGWryvZN8EK__P7PFTZ7svdHy2ZAWd;
+        HttpOnly; Secure; Path=/; Domain=notion.com; Expires=Sun, 12 Apr 2026 21:49:07
+        GMT
+      content-encoding: gzip
+      alt-svc: h3=":443"; ma=86400
     body:
-      string: '{"object":"comment","id":"23933ea0-c1e4-8180-a10e-001d4fcf0d39","parent":{"type":"page_id","page_id":"23933ea0-c1e4-81d6-a6f6-dd5b57ad4aba"},"discussion_id":"23933ea0-c1e4-81ea-a476-001c4f062db0","created_time":"2025-07-23T05:01:00.000Z","last_edited_time":"2025-07-23T05:01:00.000Z","created_by":{"object":"user","id":"6b786605-e456-4237-9c61-5efaff23c081"},"rich_text":[{"type":"text","text":{"content":"Hello
-        world","link":null},"annotations":{"bold":false,"italic":false,"strikethrough":false,"underline":false,"code":false,"color":"default"},"plain_text":"Hello
-        world","href":null}],"display_name":{"type":"integration","resolved_name":"brenwin-internal"},"request_id":"adbd7b2a-2d2a-4165-8269-4f00cea711ba"}'
-  recorded_at: 2025-07-23 05:01:06
-recorded_with: VCR-vcr/1.7.1.93
+      string: '{"object":"comment","id":"34033ea0-c1e4-8193-a220-001d29ae83c5","parent":{"type":"page_id","page_id":"34033ea0-c1e4-81c4-afa0-d1ec98de4bec"},"discussion_id":"34033ea0-c1e4-816e-b659-001c804acf56","created_time":"2026-04-12T21:19:00.000Z","last_edited_time":"2026-04-12T21:19:00.000Z","created_by":{"object":"user","id":"6b786605-e456-4237-9c61-5efaff23c081"},"rich_text":[{"type":"text","text":{"content":"Hello
+        world!","link":null},"annotations":{"bold":false,"italic":false,"strikethrough":false,"underline":false,"code":false,"color":"default"},"plain_text":"Hello
+        world!","href":null}],"display_name":{"type":"integration","resolved_name":"brenwin-internal"},"request_id":"9d02c544-abcc-4224-bd68-6009ea129c89"}'
+  recorded_at: 2026-04-12 21:19:07
+recorded_with: VCR-vcr/2.1.0

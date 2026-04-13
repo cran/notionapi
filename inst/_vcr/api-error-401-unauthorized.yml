@@ -5,33 +5,30 @@ http_interactions:
   response:
     status: 401
     headers:
-      alt-svc: h3=":443"; ma=86400
-      cf-cache-status: DYNAMIC
-      cf-ray: 96389db4dc7e271a-MEL
-      content-length: '139'
-      content-security-policy: default-src 'none'
+      date: Sun, 12 Apr 2026 21:18:38 GMT
       content-type: application/json; charset=utf-8
-      date: Wed, 23 Jul 2025 05:00:54 GMT
-      etag: W/"8b-Ukjt1ig3fDFqzO6/l491YL9Seuw"
-      referrer-policy: strict-origin-when-cross-origin
+      content-length: '139'
+      cf-ray: 9eb543be2c0fe7e1-SYD
+      cf-cache-status: DYNAMIC
+      etag: W/"8b-PLE31XUcpjHI5Wvtz+A803s5488"
       server: cloudflare
-      set-cookie:
-      - __cf_bm=KAaFrWQEeaxyJYWfiZxdys494mP_ioSY0Kf_.KrgljM-1753246854-1.0.1.1-E02H9CI1YDc0TjbtwTiffrYsffmSgdt6EaQ3fFh2yoz4DJcgT6pVN6cdmv5G.cv3RO1XcvvXhg.CmMHB8Qa8XU.AqMxEPEm2AJX_P_EIU_Y;
-        path=/; expires=Wed, 23-Jul-25 05:30:54 GMT; domain=.notion.com; HttpOnly;
-        Secure; SameSite=None
-      - _cfuvid=8h4afmyvnkJfjpa5wELMQp8kANFg4tRKNZrP3BpABcE-1753246854055-0.0.1.1-604800000;
-        path=/; domain=.notion.com; HttpOnly; Secure; SameSite=None
       strict-transport-security: max-age=31536000; includeSubDomains; preload
       vary: Accept-Encoding
+      content-security-policy: default-src 'none'
+      referrer-policy: strict-origin-when-cross-origin
       x-content-type-options: nosniff
       x-dns-prefetch-control: 'off'
       x-download-options: noopen
       x-frame-options: SAMEORIGIN
-      x-notion-request-id: 62942bf3-c19d-48a5-88cc-d0a5c9dbd7da
+      x-notion-request-id: 49c4bac9-2678-4b50-aed9-e671130ad10e
       x-permitted-cross-domain-policies: none
       x-xss-protection: '0'
+      set-cookie: __cf_bm=epJBBozMBxJotVQZaAL2AO75VGEhZu.IIHhZD4Rf_zs-1776028717.787416-1.0.1.1-msTcU7ceLN1arHe.lMaie_htbn_lqLiItmOSqQL4cLSuu7gVPFswHVMrF2cmwrdeHOEW6WG.dPJ7cBL1W71hQwBzhJLx5BsykxRg1ZOsEZdaUQmc7LEYmNsp1gS0bmza;
+        HttpOnly; Secure; Path=/; Domain=notion.com; Expires=Sun, 12 Apr 2026 21:48:38
+        GMT
+      alt-svc: h3=":443"; ma=86400
     body:
       string: '{"object":"error","status":401,"code":"unauthorized","message":"API
-        token is invalid.","request_id":"62942bf3-c19d-48a5-88cc-d0a5c9dbd7da"}'
-  recorded_at: 2025-07-23 05:00:53
-recorded_with: VCR-vcr/1.7.1.93
+        token is invalid.","request_id":"49c4bac9-2678-4b50-aed9-e671130ad10e"}'
+  recorded_at: 2026-04-12 21:18:38
+recorded_with: VCR-vcr/2.1.0
